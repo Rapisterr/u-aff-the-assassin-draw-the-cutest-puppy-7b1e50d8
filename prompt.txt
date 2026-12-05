@@ -1,0 +1,13 @@
+Draw the Cutest Puppy — one cute puppy image with code.
+
+Build a program that draws ONE image of a cute puppy
+to /output/entry.png.
+
+Everyone melts for a puppy: the floppy ears, the big
+round eyes, the tiny paws that haven't grown into them
+yet. Make the viewer say "aww" at first glance — show
+cuteness, don't explain it.
+
+Pure Python standard library only. Draw the puppy with
+code: shapes, pixels, procedural drawing. No photo, no
+copied artwork, no network, no extra files.
